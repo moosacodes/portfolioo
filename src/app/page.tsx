@@ -7,33 +7,28 @@ import { StatusLine } from "@/components/StatusLine";
 
 const projects = [
   {
-    name: "User-Space VPN",
-    role: "Independent Project",
-    year: "2026",
+    name: "Enterprise Network Lab",
+    role: "Independent Project · In Progress",
     description:
-      "A user-space network tunnel exploring packet routing, encrypted communication and low-level networking.",
+      "Designing and configuring a simulated enterprise network using Cisco Packet Tracer, VLANs, routing, DHCP and ACLs.",
   },
   {
-    name: "DeadAir",
-    role: "Independent Project",
-    year: "In Development",
+    name: "IT Helpdesk Lab",
+    role: "Independent Project · In Progress",
     description:
-      "Crowdsourced network outage detection, turning connectivity reports into real-time incident intelligence.",
+      "Building a simulated enterprise IT environment with Windows Server, Active Directory, PowerShell and ticket management.",
   },
   {
-    name: "Ghostprint",
-    role: "Independent Project",
-    year: "In Development",
+    name: "Network Monitoring Lab",
+    role: "Independent Project · In Progress",
     description:
-      "An interactive privacy scanner exploring what websites can learn about your device and browser.",
+      "Building a network monitoring environment to explore device availability, SNMP, traffic analysis and incident detection.",
   },
   {
-    name: "Rethra",
-    role: "Independent Project",
-    year: "2026",
-    image: "/rethra-release-dossier.png",
+    name: "Industrial Network Security Lab",
+    role: "Independent Project · In Progress",
     description:
-      "A desktop AI workspace designed to run models locally without relying on cloud APIs.",
+      "Exploring simulated industrial networks, network segmentation, Modbus TCP and OT security fundamentals in an isolated environment.",
   },
 ] as const;
 
@@ -93,13 +88,12 @@ export default function Home() {
                   <span className="text-lighttext3">CS Student · Networking &amp; Cybersecurity</span>
                 </h3>
               </div>
-              <p className="text-xs leading-5 text-lighttext2">University of Guelph · Class of 2029 · April graduation</p>
+              <p className="text-xs leading-5 text-lighttext2">University of Guelph · Class of 2029</p>
               <SocialIcons />
               <span className="mt-2 inline-flex items-center gap-2 text-xs text-lighttext2">
                 <span className="availability-dot h-1.5 w-1.5 rounded-full bg-[#79cfc5]" />
-                AVAILABLE FOR IT OPPORTUNITIES
+                Open to work.
               </span>
-              <p className="mt-1 text-xs text-lighttext2">Open to IT support and networking opportunities</p>
             </div>
           </div>
         </div>
@@ -154,7 +148,7 @@ export default function Home() {
               Projects
             </h2>
             <h2 className="mt-1 text-sm leading-5 text-lighttext2">
-              Things I&apos;ve built and things I&apos;m bringing to life.
+              Hands-on labs in progress as I develop practical technical skills.
             </h2>
           </div>
         </div>

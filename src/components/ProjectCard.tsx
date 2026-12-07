@@ -6,7 +6,7 @@ import { useRef, useState } from "react";
 type ProjectCardProps = {
   name: string;
   role: string;
-  year: string;
+  year?: string;
   description: string;
   image?: string;
   video?: string;
@@ -105,9 +105,11 @@ export function ProjectCard({
             <span className="inline-flex items-center text-sm font-normal leading-5 tracking-wide text-lighttext2">
               - {role}
             </span>
-            <span className="ml-auto text-xs font-normal leading-5 tracking-wide text-lighttext2">
-              {year}
-            </span>
+            {year ? (
+              <span className="ml-auto text-xs font-normal leading-5 tracking-wide text-lighttext2">
+                {year}
+              </span>
+            ) : null}
           </div>
           <p className="mt-1 text-[13px] leading-5 tracking-wide text-lighttext2">{description}</p>
         </div>
