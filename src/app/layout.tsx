@@ -15,19 +15,17 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://moosaalam.dev"),
   title: {
-    default: "Moosa Alam | Cloud Infrastructure & Systems Engineer",
+    default: "Moosa Alam — CS · Networking & Cybersecurity",
     template: "%s | Moosa Alam",
   },
   description:
-    "Moosa Alam is a University of Guelph computer science student and cloud infrastructure, systems, and software engineer building reliable networks, AI tools, and distributed systems.",
+    "Moosa Alam is a University of Guelph computer science student developing skills in networking, IT infrastructure and cybersecurity. Class of 2029.",
   keywords: [
     "Moosa Alam",
-    "cloud infrastructure engineer",
-    "systems engineer",
-    "software engineer",
-    "networking engineer",
-    "distributed systems",
-    "AI systems",
+    "networking",
+    "cybersecurity",
+    "IT infrastructure",
+    "critical infrastructure security",
     "University of Guelph",
   ],
   authors: [{ name: "Moosa Alam", url: "https://moosaalam.dev" }],
@@ -39,9 +37,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "profile",
     url: "https://moosaalam.dev",
-    title: "Moosa Alam | Cloud Infrastructure & Systems Engineer",
+    title: "Moosa Alam — CS · Networking & Cybersecurity",
     description:
-      "Portfolio of Moosa Alam, a systems and software engineer focused on cloud infrastructure, networking, reliability, and AI systems.",
+      "Portfolio of Moosa Alam, a University of Guelph computer science student focused on networking, IT infrastructure and cybersecurity.",
     siteName: "Moosa Alam",
     locale: "en_CA",
     images: [
@@ -55,9 +53,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Moosa Alam | Cloud Infrastructure & Systems Engineer",
+    title: "Moosa Alam — CS · Networking & Cybersecurity",
     description:
-      "Systems and software engineering portfolio focused on cloud infrastructure, networking, reliability, and AI systems.",
+      "Computer science student focused on networking, IT infrastructure and cybersecurity.",
     images: ["/moosa-profile.png"],
   },
   robots: {
