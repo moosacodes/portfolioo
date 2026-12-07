@@ -7,33 +7,33 @@ import { StatusLine } from "@/components/StatusLine";
 
 const projects = [
   {
-    name: "Rethra",
-    role: "Creator & Engineer",
+    name: "User-Space VPN",
+    role: "Independent Project",
     year: "2026",
-    image: "/rethra-release-dossier.png",
     description:
-      "A desktop AI workspace that runs models locally, without relying on cloud APIs.",
+      "A user-space network tunnel exploring packet routing, encrypted communication and low-level networking.",
   },
   {
     name: "DeadAir",
     role: "Independent Project",
-    year: "2026 · In Development",
+    year: "In Development",
     description:
       "Crowdsourced network outage detection, turning connectivity reports into real-time incident intelligence.",
   },
   {
     name: "Ghostprint",
     role: "Independent Project",
-    year: "2026 · In Development",
+    year: "In Development",
     description:
-      "An interactive privacy scanner revealing what websites can learn about your device and browser.",
+      "An interactive privacy scanner exploring what websites can learn about your device and browser.",
   },
   {
-    name: "User-Space VPN",
+    name: "Rethra",
     role: "Independent Project",
     year: "2026",
+    image: "/rethra-release-dossier.png",
     description:
-      "A user-space network tunnel exploring packet routing, encrypted communication, and low-level networking.",
+      "A desktop AI workspace designed to run models locally without relying on cloud APIs.",
   },
 ] as const;
 
@@ -44,10 +44,10 @@ export default function Home() {
     name: "Moosa Alam",
     url: "https://moosaalam.dev",
     image: "https://moosaalam.dev/moosa-profile.png",
-    jobTitle: "Cloud Infrastructure and Systems Engineer",
+    jobTitle: "Computer Science Student",
     description:
-      "Computer science student and software engineer focused on cloud infrastructure, networking, reliability, and AI systems.",
-    email: "mailto:alammoosa07@gmail.com",
+      "Computer science student developing practical skills in networking, IT infrastructure and cybersecurity.",
+    email: "mailto:malam20@uoguelph.ca",
     alumniOf: {
       "@type": "CollegeOrUniversity",
       name: "University of Guelph",
@@ -59,12 +59,10 @@ export default function Home() {
       "https://x.com/moosacodes",
     ],
     knowsAbout: [
-      "Cloud infrastructure",
-      "Distributed systems",
+      "IT infrastructure",
       "Computer networking",
-      "Software engineering",
-      "Artificial intelligence",
-      "Site reliability engineering",
+      "Cybersecurity",
+      "Critical infrastructure security",
     ],
   };
 
@@ -92,14 +90,16 @@ export default function Home() {
               <h1 className="text-[32px] font-bold leading-none tracking-[-0.03em]">Moosa Alam</h1>
               <div className="mb-1 flex text-[15px] leading-5">
                 <h3 className="flex row items-center">
-                  <span className="text-lighttext3">CS Student · Infrastructure &amp; Systems</span>
+                  <span className="text-lighttext3">CS Student · Networking &amp; Cybersecurity</span>
                 </h3>
               </div>
+              <p className="text-xs leading-5 text-lighttext2">University of Guelph · Class of 2029 · April graduation</p>
               <SocialIcons />
               <span className="mt-2 inline-flex items-center gap-2 text-xs text-lighttext2">
                 <span className="availability-dot h-1.5 w-1.5 rounded-full bg-[#79cfc5]" />
-                Open to Winter 2027 co-op
+                AVAILABLE FOR IT OPPORTUNITIES
               </span>
+              <p className="mt-1 text-xs text-lighttext2">Open to IT support and networking opportunities</p>
             </div>
           </div>
         </div>
@@ -110,17 +110,16 @@ export default function Home() {
           </div>
 
           <StatusLine
-            prefix="Building Rethra —"
-            name="A desktop workspace for running AI locally"
+            prefix="Studying"
+            name="Computer Science at the University of Guelph, with an Area of Emphasis in Cybersecurity"
           />
           <StatusLine
-            prefix="Interested in"
-            name="cloud infrastructure, networking & systems"
+            prefix="Developing practical skills in"
+            name="networking, IT infrastructure and network security"
           />
           <StatusLine
-            prefix="Computer Science @"
-            name="University of Guelph"
-            href="https://www.uoguelph.ca/"
+            prefix="Pursuing hands-on IT experience, focused long term on"
+            name="critical infrastructure cybersecurity"
           />
 
           <div className="mt-7 flex justify-between">
@@ -128,13 +127,12 @@ export default function Home() {
           </div>
 
           <StatusLine
-            prefix="AI Systems Engineering Intern @"
-            name="Synk"
-            suffix="— 18% reliability improvement"
+            prefix="Evaluated and debugged AI-generated code at"
+            name="Outlier"
           />
           <StatusLine
-            prefix="Performance optimization —"
-            name="14% less frame-time degradation"
+            prefix="Served as Technical Lead at"
+            name="The J Healthcare Initiative"
           />
           <StatusLine
             prefix="Earned"
@@ -145,15 +143,15 @@ export default function Home() {
       </div>
 
       <section
-        id="engineering"
-        aria-labelledby="engineering-heading"
+        id="projects"
+        aria-labelledby="projects-heading"
         className="w-full max-w-[900px] px-4 pt-16 rise-in"
         style={{ animationDelay: "240ms" }}
       >
         <div className="mx-auto mb-7 flex items-center">
           <div>
-            <h2 id="engineering-heading" className="text-[28px] font-semibold leading-8 tracking-[-0.025em] text-white/90">
-              Engineering
+            <h2 id="projects-heading" className="text-[28px] font-semibold leading-8 tracking-[-0.025em] text-white/90">
+              Projects
             </h2>
             <h2 className="mt-1 text-sm leading-5 text-lighttext2">
               Things I&apos;ve built and things I&apos;m bringing to life.
@@ -170,20 +168,39 @@ export default function Home() {
         </div>
       </section>
 
+      <section
+        id="certifications"
+        aria-labelledby="certifications-heading"
+        className="w-full max-w-[900px] px-4 pt-12 rise-in"
+        style={{ animationDelay: "300ms" }}
+      >
+        <div className="mx-auto max-w-[680px] border-t border-white/10 pt-6">
+          <h2 id="certifications-heading" className="text-xs font-semibold tracking-[0.14em] text-neutral-200">
+            CERTIFICATIONS
+          </h2>
+          <div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-sm">
+            <span className="font-medium text-neutral-100">AWS Certified Cloud Practitioner</span>
+            <span className="text-lighttext2">Amazon Web Services · September 2026 – September 2029 · Certified</span>
+          </div>
+        </div>
+      </section>
+
       <div className="relative w-full flex flex-col items-center">
         <div className="relative z-10 w-full flex flex-col items-center">
           <PhotoFan />
 
           <section className="w-full max-w-[900px] px-4 py-12">
             <div className="flex flex-col gap-3 text-lighttext3 md:text-sm text-xs text-left md:text-center md:items-center">
-              <p>Open to Winter 2027 cloud and infrastructure co-op roles.</p>
+              <h2 className="text-[28px] font-semibold leading-8 tracking-[-0.025em] text-white/90">Let&apos;s connect.</h2>
+              <p>Interested in IT support, networking and infrastructure opportunities.</p>
+              <p>Milton, Ontario, Canada</p>
               <a
-                href="mailto:alammoosa07@gmail.com"
+                href="mailto:malam20@uoguelph.ca"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group text-neutral-200 underline decoration-neutral-300 decoration-3 underline-offset-4 whitespace-nowrap self-start transition-colors hover:text-white md:self-center"
               >
-                Let&apos;s make it happen <span className="inline-block transition-transform duration-200 group-hover:translate-x-1">↗</span>
+                malam20@uoguelph.ca <span className="inline-block transition-transform duration-200 group-hover:translate-x-1">↗</span>
               </a>
             </div>
           </section>
