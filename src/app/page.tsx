@@ -22,6 +22,22 @@ const projects = [
     description:
       "A resilient multi-site network designed for a fictional electricity utility.",
   },
+  {
+    name: "Packetwatch",
+    role: "Independent Project · In Progress",
+    href: "https://github.com/moosacodes/packetwatch",
+    image: "/projects/packetwatch.svg",
+    description:
+      "A lightweight network diagnostics and packet analysis tool.",
+  },
+  {
+    name: "Substation",
+    role: "Independent Project · In Progress",
+    href: "https://github.com/moosacodes/substation",
+    image: "/projects/substation.svg",
+    description:
+      "An isolated industrial control network and OT cybersecurity simulation.",
+  },
 ] as const;
 
 export default function Home() {
