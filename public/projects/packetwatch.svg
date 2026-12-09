@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="100" y1="60" x2="1080" y2="620" gradientUnits="userSpaceOnUse"><stop stop-color="#131a20"/><stop offset="1" stop-color="#080b0e"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(-160 0 0 -155 756 338)" gradientUnits="userSpaceOnUse"><stop stop-color="#79cfc5" stop-opacity=".13"/><stop offset="1" stop-color="#79cfc5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/><path fill="url(#glow)" d="M0 0h1200v675H0z"/>
+  <g stroke="#9cb2bc" stroke-opacity=".06"><path d="M0 135h1200M0 270h1200M0 405h1200M0 540h1200M150 0v675M300 0v675M450 0v675M600 0v675M750 0v675M900 0v675M1050 0v675"/></g>
+  <g stroke="#526570" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M142 234h194m-194 104h194m-194 104h194"/>
+    <rect x="142" y="201" width="100" height="66" rx="9" fill="#10171c"/><rect x="251" y="201" width="85" height="66" rx="9" fill="#10171c"/>
+    <rect x="142" y="305" width="100" height="66" rx="9" fill="#10171c"/><rect x="251" y="305" width="85" height="66" rx="9" fill="#10171c"/>
+    <rect x="142" y="409" width="100" height="66" rx="9" fill="#10171c"/><rect x="251" y="409" width="85" height="66" rx="9" fill="#10171c"/>
+    <path d="M365 234h86q38 0 38 38v25q0 40 40 40h73m-237 1h141m-141 104h86q38 0 38-38v-27q0-39 40-39h73"/>
+    <circle cx="755" cy="338" r="150" stroke="#79cfc5" stroke-opacity=".78" stroke-width="5"/>
+    <circle cx="755" cy="338" r="123" stroke="#79cfc5" stroke-opacity=".24" stroke-dasharray="3 13"/>
+    <path d="m861 444 116 116" stroke="#79cfc5" stroke-width="16"/>
+    <path d="M663 355h29l23-42 29 78 29-62 23 26h50" stroke="#9ee5d5" stroke-width="4"/>
+    <path d="M1003 239h78v198h-78z" fill="#10171c"/><path d="M1022 280h40m-40 28h40m-40 28h26m-26 66 18-20 16 13 15-32"/>
+  </g>
+  <g fill="#79cfc5"><circle cx="188" cy="234" r="5"/><circle cx="188" cy="338" r="5"/><circle cx="188" cy="442" r="5"/><circle cx="755" cy="338" r="8"/></g>
+  <g stroke="#9ee5d5" stroke-opacity=".35"><path d="M365 220h68m-68 28h42M365 324h55m-55 28h73M365 428h68m-68 28h42"/></g>
+</svg>
