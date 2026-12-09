@@ -7,28 +7,20 @@ import { StatusLine } from "@/components/StatusLine";
 
 const projects = [
   {
-    name: "Enterprise Network Lab",
+    name: "Service Desk",
     role: "Independent Project · In Progress",
+    href: "https://github.com/moosacodes/service-desk",
+    image: "/projects/service-desk.svg",
     description:
-      "Designing and configuring a simulated enterprise network using Cisco Packet Tracer, VLANs, routing, DHCP and ACLs.",
+      "A simulated university IT support environment focused on troubleshooting and incident resolution.",
   },
   {
-    name: "IT Helpdesk Lab",
+    name: "Utility Network",
     role: "Independent Project · In Progress",
+    href: "https://github.com/moosacodes/utility-network",
+    image: "/projects/utility-network.svg",
     description:
-      "Building a simulated enterprise IT environment with Windows Server, Active Directory, PowerShell and ticket management.",
-  },
-  {
-    name: "Network Monitoring Lab",
-    role: "Independent Project · In Progress",
-    description:
-      "Building a network monitoring environment to explore device availability, SNMP, traffic analysis and incident detection.",
-  },
-  {
-    name: "Industrial Network Security Lab",
-    role: "Independent Project · In Progress",
-    description:
-      "Exploring simulated industrial networks, network segmentation, Modbus TCP and OT security fundamentals in an isolated environment.",
+      "A resilient multi-site network designed for a fictional electricity utility.",
   },
 ] as const;
 
