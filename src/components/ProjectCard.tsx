@@ -7,6 +7,7 @@ type ProjectCardProps = {
   name: string;
   role: string;
   year?: string;
+  href?: string;
   description: string;
   image?: string;
   video?: string;
@@ -16,6 +17,7 @@ export function ProjectCard({
   name,
   role,
   year,
+  href,
   description,
   image,
   video,
@@ -100,7 +102,16 @@ export function ProjectCard({
         <div className="pt-3 pb-4">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
             <h4 className="text-base font-semibold leading-5 tracking-[-0.01em] text-neutral-100">
-              {name}
+              {href ? (
+                <a
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-[#79cfc5] focus-visible:outline-none focus-visible:text-[#79cfc5]"
+                >
+                  {name}
+                </a>
+              ) : name}
             </h4>
             <span className="inline-flex items-center text-sm font-normal leading-5 tracking-wide text-lighttext2">
               - {role}
